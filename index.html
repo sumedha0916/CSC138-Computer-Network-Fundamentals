@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sumedha Suresh's engineering portfolio: networking and systems projects with code, architecture, and implementation notes.">
+  <title>Sumedha Suresh | Engineering Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Sumedha Suresh home">SS<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="intro-title">
+      <p class="eyebrow">Engineering portfolio · Computer networks and systems</p>
+      <h1 id="intro-title">I build systems where the details matter.</h1>
+      <p class="hero-copy">I’m Sumedha Suresh, a student interested in networking and software systems. My coursework has included reliable file transfer, link-state routing, request metering, and network security.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+        <a class="button github-button" href="https://github.com/sumedha0916" target="_blank" rel="noopener">GitHub profile <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Selected work</p>
+          <h2 id="projects-title">Systems projects</h2>
+        </div>
+        <p class="section-intro">These case studies explain how each system behaves, the choices behind its design, and the boundaries of the code.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card featured">
+          <div class="card-topline"><span>01 / Reliable transport</span><span class="tag">Java · UDP</span></div>
+          <h3>Reliable UDP File Sender</h3>
+          <p>A sender that transfers file segments through a proxy, tracks cumulative acknowledgments, adjusts its window, and retransmits when packets are lost.</p>
+          <ul class="signal-list"><li>Sliding window and congestion response</li><li>RTT estimates, retransmission timeout, and Karn sampling rule</li><li>Thread-safe state shared by sender and ACK reader</li></ul>
+          <a class="text-link" href="projects/reliable-udp.html">Read the case study <span aria-hidden="true">↗</span></a>
+          <p class="repo-placeholder">Repository: <a href="https://github.com/sumedha0916/CSC138-Computer-Network-Fundamentals" target="_blank" rel="noopener">CSC138 Computer Network Fundamentals ↗</a></p>
+        </article>
+
+        <article class="project-card">
+          <div class="card-topline"><span>02 / Routing</span><span class="tag">Java 21 · Graphs</span></div>
+          <h3>Link-State Routing Engine</h3>
+          <p>Processes topology changes, computes routes from graph snapshots, and publishes complete forwarding tables as versioned snapshots.</p>
+          <ul class="signal-list"><li>Dijkstra-based route computation</li><li>Serialized updates and immutable published tables</li></ul>
+          <a class="text-link" href="projects/link-state-routing.html">Read the case study <span aria-hidden="true">↗</span></a>
+          <p class="repo-placeholder">Repository: <a href="https://github.com/sumedha0916/CSC138-Computer-Network-Fundamentals" target="_blank" rel="noopener">CSC138 Computer Network Fundamentals ↗</a></p>
+        </article>
+
+        <article class="project-card">
+          <div class="card-topline"><span>03 / Gateway</span><span class="tag">Java 21 · HTTP · Redis</span></div>
+          <h3>Metered Chat Gateway</h3>
+          <p>Accepts a bounded HTTP request, checks a caller’s tier, reserves usage with Redis, and forwards allowed requests to an OpenAI-compatible service.</p>
+          <ul class="signal-list"><li>WHOIS, RFC 868 Time, and Redis services</li><li>Concurrent independent backend lookups</li></ul>
+          <a class="text-link" href="projects/metered-gateway.html">Read the case study <span aria-hidden="true">↗</span></a>
+          <p class="repo-placeholder">Repository: <a href="https://github.com/sumedha0916/CSC138-Computer-Network-Fundamentals" target="_blank" rel="noopener">CSC138 Computer Network Fundamentals ↗</a></p>
+        </article>
+
+        <article class="project-card compact">
+          <div class="card-topline"><span>Supporting project</span><span class="tag">Java</span></div>
+          <h3>Edge Security Policy</h3>
+          <p>Combines a per-IP token bucket with token authentication, ownership checks, and allowlist-based request validation.</p>
+          <a class="text-link" href="projects/edge-policy.html">Read project notes <span aria-hidden="true">↗</span></a>
+          <p class="repo-placeholder">This file depends on separate <code>Main</code> definitions that are not included in this source bundle.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div>
+        <p class="eyebrow">About</p>
+        <h2 id="about-title">I like understanding what happens between the endpoints.</h2>
+      </div>
+      <div class="about-copy">
+        <p>My networking projects have pushed me to think about protocol boundaries, failure cases, shared state, and the evidence needed to trust a system. I’m using this portfolio to explain the actual design and limits of that work, not just list technologies.</p>
+      </div>
+    </section>
+
+    <section class="contact-band" id="contact" aria-labelledby="contact-title">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">Let’s talk about systems work.</h2>
+      </div>
+      <div class="contact-placeholder">
+        <p><a href="https://github.com/sumedha0916" target="_blank" rel="noopener">Find me on GitHub ↗</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Sumedha Suresh · Engineering portfolio</span>
+    <span>Static HTML, built for readable project notes.</span>
+  </footer>
+</body>
+</html>
